@@ -1,19 +1,19 @@
-﻿# Lahirunie Dulsara — Portfolio
+# Lahirunie Dulsara ? Portfolio
 
-A static HTML and CSS portfolio hosted with GitHub Pages. No build tools or dependencies are needed.
+Static HTML and CSS pages for GitHub Pages. No build tools or dependencies are required.
 
-## Edit the content
+## Edit the portfolio
 
-- Open `index.html` in a text editor. The page content is grouped into labeled sections: About, Education, Projects, Publications, Experience and volunteering, Skills, and Contact.
-- Replace the portrait at `assets/lahirunie-dulsara.png` to change the photo. Keep the same filename, or update the image path in `index.html`.
-- Update colors, spacing and responsive layout in `styles.css`.
+- Each section has its own page: `index.html`, `about.html`, `education.html`, `projects.html`, `publications.html`, `work.html`, `volunteering.html`, `skills.html`, and `contact.html`. Edit the relevant HTML file to change its text.
+- Edit `styles.css` to change colors, layout and typography.
+- Replace `assets/lahirunie-dulsara.png` to change the home portrait.
+- The header CV button downloads `assets/CV_Lahirunie_Dulsara.pdf`; replace that PDF when the CV is updated.
+- Add volunteering photos to `assets/volunteering/` named `photo-01.jpeg` through `photo-05.jpeg`. The gallery is in `volunteering.html`.
 
 ## Preview
 
-Open `index.html` in a browser, or from this folder run `py -m http.server 8000` and visit `http://localhost:8000`.
+Open `index.html` in a browser, or run `py -m http.server 8000` in this folder and visit `http://localhost:8000`.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-This repository is `lahirunie-dulsara/My-Portfolio`, so its project site URL is `https://lahirunie-dulsara.github.io/My-Portfolio/`. In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
-
-For the shorter `https://lahirunie-dulsara.github.io/` URL, the repository needs the name `lahirunie-dulsara.github.io`.
+For this repository (`lahirunie-dulsara/My-Portfolio`), enable **Settings ? Pages ? Deploy from a branch**, then select `main` and `/(root)`. The project site URL is `https://lahirunie-dulsara.github.io/My-Portfolio/`.
